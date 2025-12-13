@@ -66,7 +66,7 @@ export default async function SpaPage({ params }: Props) {
               </ul>
               <button
                 type="button"
-                className="bg-[#4a5a42] text-[#f4f2eb] px-8 py-4 text-sm tracking-[0.1em] uppercase font-medium hover:bg-[#5a6b50] transition-all"
+                className="bg-[#4a5a42] text-white px-8 py-3.5 text-sm tracking-[0.1em] uppercase font-medium hover:bg-[#5a6b50] transition-all rounded-full"
               >
                 {t('main.cta')}
               </button>
@@ -149,7 +149,7 @@ export default async function SpaPage({ params }: Props) {
           </h2>
           <button
             type="button"
-            className="bg-[#4a5a42] text-[#f4f2eb] px-10 py-4 text-sm tracking-[0.1em] uppercase font-medium hover:bg-[#5a6b50] transition-all"
+            className="bg-[#4a5a42] text-white px-10 py-3.5 text-sm tracking-[0.1em] uppercase font-medium hover:bg-[#5a6b50] transition-all rounded-full"
           >
             {t('cta.button')}
           </button>

@@ -96,7 +96,7 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
               <button
                 type="button"
                 onClick={() => openBooking()}
-                className="text-[12px] tracking-[0.1em] uppercase px-6 py-3 bg-[#4a5a42] text-white font-medium hover:bg-[#3d4a35] transition-colors duration-300 shadow-sm"
+                className="text-[12px] tracking-[0.1em] uppercase px-6 py-2.5 bg-[#4a5a42] text-white font-medium hover:bg-[#3d4a35] transition-all duration-300 rounded-full"
               >
                 {t('bookStay')}
               </button>
@@ -184,7 +184,7 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
                 setIsMenuOpen(false);
                 openBooking();
               }}
-              className="w-full py-4 bg-[#4a5a42] text-white text-[12px] tracking-[0.1em] uppercase font-medium"
+              className="w-full py-4 bg-[#4a5a42] text-white text-[12px] tracking-[0.1em] uppercase font-medium rounded-full"
             >
               {t('bookStay')}
             </button>
