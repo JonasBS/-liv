@@ -7,14 +7,6 @@ import { roomsApi, availabilityApi, bookingsApi } from '../services/api';
 import type { Room, AvailableRoom, DateSelection, BookingFormData } from '../types';
 import './BookingModal.css';
 
-interface Country {
-  code: string;
-  name: string;
-  dialCode: string;
-  flag: string;
-  language: string;
-}
-
 interface BookingModalProps {
   onClose: () => void;
   showToast: (message: string, type: 'success' | 'error') => void;

@@ -70,7 +70,7 @@ export const roomUnitsApi = {
   },
   update: async (
     unitId: number,
-    payload: { label?: string; ttlock_lock_id?: string | null; active?: boolean }
+    payload: { label?: string; ttlock_lock_id?: string | null; active?: boolean | number }
   ): Promise<RoomUnit> => {
     const response = await apiClient.patch<RoomUnit>(`/rooms/units/${unitId}`, payload);
     return response.data;

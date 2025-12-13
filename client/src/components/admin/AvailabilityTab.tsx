@@ -184,7 +184,7 @@ const AvailabilityTab = () => {
     }
   };
 
-  const handleBulkRoomUpdate = async (shouldOpen: boolean) => {
+  const _handleBulkRoomUpdate = async (shouldOpen: boolean) => {
     if (typeof selectedTarget !== 'number') return;
 
     setViewLoading(true);
@@ -428,7 +428,7 @@ const AvailabilityTab = () => {
     }
   };
 
-  const handleBulkRoomPrice = async () => {
+  const _handleBulkRoomPrice = async () => {
     if (typeof selectedTarget !== 'number') return;
     if (!bulkRoomPrice) return;
 

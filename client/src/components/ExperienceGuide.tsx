@@ -286,7 +286,6 @@ const ExperienceGuide = () => {
     if (!bookingExperience) return;
     
     // Get guest info from preferences token if available
-    const token = getTokenFromUrl();
     let guestName = '';
     let guestEmail = '';
     let guestPhone = '';
@@ -336,12 +335,6 @@ const ExperienceGuide = () => {
     } finally {
       setBookingLoading(false);
     }
-  };
-
-  // Get min date (today)
-  const getMinDate = () => {
-    const today = new Date();
-    return today.toISOString().split('T')[0];
   };
 
   // Check if a date is in the past

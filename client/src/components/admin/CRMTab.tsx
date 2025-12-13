@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState, useCallback } from 'react';
-import { format, formatDistanceToNow, differenceInDays, addDays, isAfter, isBefore } from 'date-fns';
+import { format, formatDistanceToNow, differenceInDays, addDays, isAfter } from 'date-fns';
 import { da } from 'date-fns/locale';
 import { crmApi } from '../../services/api';
 import type { CrmGuest, CrmGuestDetail, CrmCampaign, CrmFeedbackEntry, CrmFeedbackSummary } from '../../types';
@@ -890,7 +890,7 @@ const CRMTab = ({ filter, initialGuestId = null }: CRMTabProps) => {
                 <div className="modal-section">
                   <h3>📋 Bookinghistorik</h3>
                   <div className="booking-timeline">
-                    {guestDetail.bookings.map((booking, idx) => (
+                    {guestDetail.bookings.map((booking) => (
                       <div key={booking.id} className="booking-item">
                         <div className="booking-marker" />
                         <div className="booking-content">

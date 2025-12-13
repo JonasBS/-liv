@@ -187,6 +187,7 @@ export interface CrmGuest {
   total_stays: number;
   total_nights: number;
   lifetime_value: number;
+  total_revenue?: number;
   last_check_out?: string | null;
   next_follow_up?: string | null;
   open_tasks?: number;
@@ -212,6 +213,7 @@ export interface CrmGuestDetail extends CrmGuest {
   interactions: GuestInteraction[];
   bookings: Booking[];
   feedback?: CrmFeedbackEntry[];
+  total_revenue?: number;
 }
 
 export interface CrmCampaign {

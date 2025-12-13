@@ -1,5 +1,5 @@
 import { useState, useEffect, useMemo } from 'react';
-import { format, formatDistanceToNow, differenceInDays } from 'date-fns';
+import { format, formatDistanceToNow } from 'date-fns';
 import { da } from 'date-fns/locale';
 import { bookingsApi } from '../../services/api';
 import type { Booking } from '../../types';
