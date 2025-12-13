@@ -45,7 +45,6 @@ const AvailabilityTab = () => {
   const [singleAvailability, setSingleAvailability] = useState<AvailabilityDay[]>([]);
   const [allAvailability, setAllAvailability] = useState<AllAvailabilityMap>({});
   const [viewLoading, setViewLoading] = useState(false);
-  const [bulkRoomPrice, setBulkRoomPrice] = useState('');
   const [bulkAllPrice, setBulkAllPrice] = useState('');
   const [selectionAnchor, setSelectionAnchor] = useState<{ roomId: number; date: string } | null>(null);
   const [selectedDates, setSelectedDates] = useState<string[]>([]);
