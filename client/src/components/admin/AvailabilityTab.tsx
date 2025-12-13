@@ -184,29 +184,6 @@ const AvailabilityTab = () => {
     }
   };
 
-  const _handleBulkRoomUpdate = async (shouldOpen: boolean) => {
-    if (typeof selectedTarget !== 'number') return;
-
-    setViewLoading(true);
-    try {
-      const start = startOfMonth(currentMonth);
-      const end = endOfMonth(currentMonth);
-      const days = eachDayOfInterval({ start, end });
-      for (const day of days) {
-        const dateStr = format(day, 'yyyy-MM-dd');
-        const openUnits = shouldOpen ? null : 0;
-        await availabilityApi.setAvailability(selectedTarget, dateStr, { openUnits });
-      }
-
-      await loadSingleAvailability(selectedTarget);
-      await loadBookings();
-    } catch (error) {
-      console.error('Error bulk updating:', error);
-    } finally {
-      setViewLoading(false);
-    }
-  };
-
   const handleBulkAllUpdate = async (shouldOpen: boolean) => {
     if (!rooms.length) return;
 
@@ -425,30 +402,6 @@ const AvailabilityTab = () => {
       await loadBookings();
     } catch (error) {
       console.error('Error toggling availability:', error);
-    }
-  };
-
-  const _handleBulkRoomPrice = async () => {
-    if (typeof selectedTarget !== 'number') return;
-    if (!bulkRoomPrice) return;
-
-    setViewLoading(true);
-    try {
-      const priceValue = Number(bulkRoomPrice);
-      if (Number.isNaN(priceValue)) {
-        return;
-      }
-
-      for (const day of monthDays) {
-        const dateStr = format(day, 'yyyy-MM-dd');
-        await availabilityApi.setPrice(selectedTarget, dateStr, priceValue);
-      }
-      setBulkRoomPrice('');
-      await loadSingleAvailability(selectedTarget);
-    } catch (error) {
-      console.error('Error updating prices for room:', error);
-    } finally {
-      setViewLoading(false);
     }
   };
 
