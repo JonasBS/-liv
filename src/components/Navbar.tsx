@@ -39,11 +39,7 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
   return (
     <>
       <nav
-        className={`fixed top-0 w-full z-50 transition-all duration-500 ${
-          isScrolled 
-            ? 'bg-[#f4f2eb] shadow-sm' 
-            : 'bg-[#f4f2eb]/80 backdrop-blur-sm'
-        }`}
+        className="fixed top-0 w-full z-50 transition-all duration-500 bg-[#f4f2eb] shadow-sm"
         role="navigation"
       >
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
@@ -52,21 +48,21 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
             {/* Logo - Left */}
             <Link
               href="/"
-              className="font-display text-xl lg:text-2xl tracking-[0.08em] text-[#2d2820] hover:opacity-70 transition-opacity"
+              className="font-display text-xl lg:text-2xl tracking-[0.15em] uppercase text-[#2d2820] hover:opacity-70 transition-opacity font-medium"
             >
               ØLIV
             </Link>
 
             {/* Center Navigation - Desktop */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden lg:flex items-center gap-10">
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
                   href={link.href}
-                  className={`text-[13px] tracking-[0.02em] transition-colors duration-300 ${
+                  className={`text-[13px] tracking-[0.05em] transition-colors duration-300 font-medium ${
                     pathname === link.href 
                       ? 'text-[#2d2820]' 
-                      : 'text-[#8a7a6a] hover:text-[#2d2820]'
+                      : 'text-[#5a5a5a] hover:text-[#2d2820]'
                   }`}
                 >
                   {link.label}
@@ -100,7 +96,7 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
               <button
                 type="button"
                 onClick={() => openBooking()}
-                className="text-[12px] tracking-[0.08em] uppercase px-5 py-2.5 bg-[#2d2820] text-[#f4f2eb] hover:bg-[#1c1a17] transition-colors duration-300"
+                className="text-[12px] tracking-[0.1em] uppercase px-6 py-3 bg-[#4a5a42] text-white font-medium hover:bg-[#3d4a35] transition-colors duration-300 shadow-sm"
               >
                 {t('bookStay')}
               </button>
@@ -188,7 +184,7 @@ export const Navbar = ({ locale = 'da' }: NavbarProps) => {
                 setIsMenuOpen(false);
                 openBooking();
               }}
-              className="w-full py-4 bg-[#2d2820] text-[#f4f2eb] text-[12px] tracking-[0.1em] uppercase"
+              className="w-full py-4 bg-[#4a5a42] text-white text-[12px] tracking-[0.1em] uppercase font-medium"
             >
               {t('bookStay')}
             </button>
