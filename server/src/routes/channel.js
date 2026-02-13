@@ -144,6 +144,51 @@ router.post('/sync', async (req, res, next) => {
   }
 });
 
+// NEW: Channel Manager: Receive availability updates from external channel
+router.post('/availability', async (req, res, next) => {
+  try {
+    const { channel, room_id, availability } = req.body;
+    
+    if (!channel || !room_id || !Array.isArray(availability)) {
+      return res.status(400).json({ error: 'Invalid request: channel, room_id, and availability array required' });
+    }
+    
+    // Log the sync
+    await dbRun(`
+      INSERT INTO channel_sync (channel, action, data, status)
+      VALUES (?, 'availability_update', ?, 'in_progress')
+    `, [channel, JSON.stringify({ room_id, availability })]);
+    
+    // Update availability for each date
+    for (const avail of availability) {
+      const { date, available, open_units, price, min_stay } = avail;
+      
+      // Upsert availability
+      await dbRun(`
+        INSERT INTO availability (room_id, date, available, open_units, price, min_stay, source, synced_at)
+        VALUES (?, ?, ?, ?, ?, ?, 'channel_sync', datetime('now'))
+        ON CONFLICT(room_id, date) DO UPDATE SET
+          available = excluded.available,
+          open_units = excluded.open_units,
+          price = excluded.price,
+          min_stay = excluded.min_stay,
+          source = 'channel_sync',
+          synced_at = datetime('now')
+      `, [room_id, date, available ? 1 : 0, open_units, price, min_stay]);
+    }
+    
+    res.json({ 
+      success: true,
+      message: `Updated availability for ${availability.length} dates`,
+      room_id,
+      channel
+    });
+  } catch (error) {
+    next(error);
+  }
+});
+
+
 // Channel Manager: Receive booking from external channel
 router.post('/booking', async (req, res, next) => {
   try {
