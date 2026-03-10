@@ -3,6 +3,8 @@ import { getTranslations } from 'next-intl/server';
 import Image from 'next/image';
 import { type Locale } from '@/i18n/config';
 import { RoomBookingButton } from '@/components/RoomBookingButton';
+import { StatusBadge } from '@/components/StatusBadge';
+import type { FacilityStatus } from '@/types/facility';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -190,6 +192,82 @@ export default async function AccommodationPage({ params }: Props) {
             </div>
           </div>
         ))}
+      </section>
+
+      {/* Coming Rooms */}
+      <section className="py-20 lg:py-32 bg-white">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <span className="text-[11px] tracking-[0.3em] uppercase text-[#8a7a6a] mb-4 block">
+              2026
+            </span>
+            <h2 className="font-display text-3xl md:text-4xl lg:text-5xl text-[#2d2820] mb-4">
+              Kommende værelser
+            </h2>
+            <p className="text-[#6b5a4a] max-w-lg mx-auto">
+              Nye værelser er på vej som del af vores 2026-udvidelse.
+            </p>
+          </div>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div className="p-8 bg-[#f4f2eb] border border-dashed border-[#ddd8cc]">
+              <div className="mb-4">
+                <StatusBadge status="coming-2026" />
+              </div>
+              <h3 className="font-display text-2xl text-[#2d2820] mb-3">Nye Hotelværelser</h3>
+              <p className="text-[#6b5a4a] text-sm leading-relaxed mb-4">
+                Nye værelser i moderne fløje med udsigt over landskabet. Designet med samme respekt for naturmaterialer og ro.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Naturmaterialer
+                </span>
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Landskabsudsigt
+                </span>
+              </div>
+            </div>
+
+            <div className="p-8 bg-[#f4f2eb] border border-dashed border-[#ddd8cc]">
+              <div className="mb-4">
+                <StatusBadge status="coming-dream" />
+              </div>
+              <h3 className="font-display text-2xl text-[#2d2820] mb-3">VIP Cabins</h3>
+              <p className="text-[#6b5a4a] text-sm leading-relaxed mb-4">
+                Eksklusive fritliggende hytter i den nordlige del af grunden med privat terrasse og udsigt over havet.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Privat terrasse
+                </span>
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Havudsigt
+                </span>
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Eksklusivt
+                </span>
+              </div>
+            </div>
+
+            <div className="p-8 bg-[#f4f2eb] border border-dashed border-[#ddd8cc]">
+              <div className="mb-4">
+                <StatusBadge status="coming-dream" />
+              </div>
+              <h3 className="font-display text-2xl text-[#2d2820] mb-3">Familiefløj</h3>
+              <p className="text-[#6b5a4a] text-sm leading-relaxed mb-4">
+                Større værelser og lejligheder designet til familier med adgang til legepladser og skov-eventyr.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Familievenligt
+                </span>
+                <span className="text-[10px] tracking-[0.1em] uppercase text-[#8a7a6a] px-3 py-1.5 border border-[#ddd8cc]">
+                  Ekstra plads
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Whats Included - Elegant Grid */}

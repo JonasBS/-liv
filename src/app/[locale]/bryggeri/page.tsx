@@ -245,6 +245,26 @@ export default async function BreweryPage({ params }: Props) {
           </div>
         </section>
 
+        {/* Brewery Status */}
+        <section className="py-16 bg-[#f4f2eb]">
+          <div className="max-w-3xl mx-auto px-6 lg:px-8">
+            <div className="p-8 bg-white border border-dashed border-[#ddd8cc] rounded-sm text-center">
+              <div className="flex items-center justify-center gap-3 mb-4">
+                <span className="inline-flex items-center gap-1.5 text-[10px] font-medium tracking-[0.05em] uppercase bg-[#4a5a42]/10 text-[#4a5a42] border border-[#4a5a42]/20 rounded-full px-3 py-1">
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#4a5a42] animate-pulse" />
+                  Under opbygning
+                </span>
+              </div>
+              <h3 className="font-display text-xl font-medium mb-3 text-[#2d2820]">
+                Bryggeri-bygning 2026
+              </h3>
+              <p className="text-[#6b5a4a] text-sm leading-relaxed">
+                Det fysiske bryggeri er under opbygning som del af vores 2026-udvidelse. Ølproduktionen kører allerede — smagninger kan bookes i forbindelse med ophold.
+              </p>
+            </div>
+          </div>
+        </section>
+
         {/* Philosophy */}
         <section className="py-20 bg-olive/5">
           <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">

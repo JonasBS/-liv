@@ -1,5 +1,7 @@
 import { Hero } from '@/components/Hero';
+import { MaterialsSection } from '@/components/MaterialsSection';
 import { ExperienceSection } from '@/components/ExperienceSection';
+import { ZoneOverview } from '@/components/ZoneOverview';
 import { SeasonsSection } from '@/components/SeasonsSection';
 import { PlaceSection } from '@/components/PlaceSection';
 import { GallerySection } from '@/components/GallerySection';
@@ -9,9 +11,11 @@ export default function HomePage() {
   return (
     <main className="grain-overlay">
       <Hero />
+      <MaterialsSection />
       <ExperienceSection />
-      <SeasonsSection />
+      <ZoneOverview />
       <PlaceSection />
+      <SeasonsSection />
       <GallerySection />
       <TestimonialsSection />
     </main>

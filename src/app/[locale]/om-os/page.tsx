@@ -4,6 +4,7 @@ import { getTranslations } from 'next-intl/server';
 
 import { type Locale } from '@/i18n/config';
 import Image from 'next/image';
+import { VisionTimeline } from '@/components/VisionTimeline';
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -152,6 +153,9 @@ export default async function AboutPage({ params }: Props) {
             </div>
           </div>
         </section>
+
+        {/* Vision Timeline */}
+        <VisionTimeline />
 
         {/* Contact */}
         <section className="py-20 bg-cream">

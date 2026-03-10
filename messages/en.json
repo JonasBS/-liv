@@ -8,6 +8,13 @@
     "spa": "Spa & Experiences",
     "brewery": "ØLIV Brew",
     "about": "About us",
+    "experiences": "Experiences",
+    "leisure": "Leisure & Retreat",
+    "adventures": "Adventures",
+    "artNav": "Art & Reflection",
+    "dining": "Dining",
+    "events": "Events",
+    "grounds": "The Grounds",
     "bookStay": "Enquire stay"
   },
   "hero": {
@@ -116,11 +123,45 @@
     "cta": "Enquire stay",
     "ctaNote": "We'll get back to you within 24 hours with availability and offer"
   },
+  "materials": {
+    "overline": "Architecture & Materials",
+    "title": "Built with respect for history",
+    "subtitle": "Every material tells a story. From lime-washed walls and heavy oak timber to cobblestones and thatched roofs — the farm is a living monument to Danish building tradition.",
+    "architecture": {
+      "imageAlt": "ØLIV farm architecture",
+      "label": "Architecture",
+      "title": "Bornholm half-timber from 1780",
+      "detailLabel1": "Construction",
+      "detail1": "Classic Danish half-timber with solid oak posts and lime-washed panels. Every beam bears traces of centuries of craftsmanship.",
+      "detailLabel2": "Restoration",
+      "detail2": "Carefully restored with respect for original techniques. Modern comfort behind historic walls.",
+      "detailLabel3": "Sustainability",
+      "detail3": "Natural materials, solar panels integrated discreetly, and a philosophy of preserving rather than replacing."
+    },
+    "kalk": {
+      "title": "Lime-washed walls",
+      "description": "Traditional lime washing gives the characteristic white walls their warm, living surface."
+    },
+    "timber": {
+      "title": "Oak timber",
+      "description": "Solid oak timber in the construction — patinated by time and weather to a deep, warm colour."
+    },
+    "stone": {
+      "title": "Cobblestone & granite",
+      "description": "Bornholm granite and cobblestones in floors and paths connect the farm to the island's geology."
+    },
+    "straw": {
+      "title": "Thatched roof",
+      "description": "The classic thatched roof insulates naturally and gives the farm its unique silhouette against the sky."
+    },
+    "quote": "We don't build new — we preserve the old and let it live on.",
+    "quoteAttribution": "ØLIV · Philosophy"
+  },
   "place": {
     "title": "300 meters from the Baltic Sea",
     "text1": "Bornholm is different. The island has its own light, its own rhythm and its own atmosphere. Here the distance to Sweden is shorter than to Copenhagen, and nature is always close.",
-    "text2": "ØLIV is located in the heart of the Bornholm landscape, where farm life meets the sea, and calm meets nature's rhythms. It's a place where you can feel the difference – where the pace slows, and where you can be present.",
-    "text3": "Come and experience authentic farm hospitality on a small farm by the sea. No shows, no exaggerations – just good craftsmanship and genuine experiences."
+    "text2": "ØLIV is located in the heart of the Bornholm landscape, where farm life meets the sea, and calm meets nature's rhythms. It's a place where you can feel the difference — where the pace slows, and where you can be present.",
+    "text3": "Come and experience authentic farm hospitality on a small farm by the sea. No shows, no exaggerations — just good craftsmanship and genuine experiences."
   },
   "press": {
     "title": "In the press",
@@ -158,7 +199,13 @@
       "accommodation": "Accommodation",
       "spa": "Spa",
       "brewery": "Brewery",
-      "about": "About us"
+      "about": "About us",
+      "leisure": "Leisure & Retreat",
+      "adventures": "Adventures",
+      "art": "Art & Reflection",
+      "dining": "Dining",
+      "events": "Events",
+      "grounds": "The Grounds"
     }
   },
   "booking": {
@@ -450,6 +497,335 @@
         "message": "Message",
         "submit": "Send message"
       }
+    }
+  },
+  "status": {
+    "available": "Available",
+    "coming2026": "Opening 2026",
+    "comingDream": "Coming soon"
+  },
+  "zones": {
+    "title": "Experience ØLIV",
+    "subtitle": "Six unique experience zones — from calm retreat to adventure and celebration.",
+    "leisure": {
+      "title": "Leisure & Retreat",
+      "description": "Saunas, dipping pools and outdoor baths in natural surroundings."
+    },
+    "adventures": {
+      "title": "Adventures & Exploration",
+      "description": "Playgrounds, tree climbing and forest adventures for the whole family."
+    },
+    "celebrations": {
+      "title": "Celebrations",
+      "description": "Midsummer, weddings and seasonal events under the open sky."
+    },
+    "dining": {
+      "title": "Natural Dining & Living",
+      "description": "Greenhouse dining, edible gardens and farm-to-table experiences."
+    },
+    "art": {
+      "title": "Art & Reflection",
+      "description": "Art installations, illuminated paths and sculptures in nature."
+    },
+    "brewery": {
+      "title": "ØLIV Brew",
+      "description": "Microbrewery with tastings, tours and beer brewed from local ingredients."
+    }
+  },
+  "leisure": {
+    "meta": {
+      "title": "Leisure & Retreat – ØLIV",
+      "description": "Saunas, dipping pools and outdoor baths. Find calm in natural surroundings at ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Leisure & Retreat",
+      "subtitle": "Warmth, cold and silence. A place where the body lands and the mind finds peace."
+    },
+    "intro": {
+      "title": "Rest for body and mind",
+      "text1": "Leisure & Retreat at ØLIV is a collection of spaces designed for relaxation and presence. From the intimate farm sauna to upcoming dipping pools and outdoor baths.",
+      "text2": "Everything is conceived in harmony with nature — wood, stone, water and the Bornholm air."
+    },
+    "facilities": {
+      "sauna": {
+        "title": "Farm Sauna",
+        "description": "Our traditional wooden sauna with room for a few guests at a time. Warm up, cool down in cold water, and feel the calm."
+      },
+      "dippingPool": {
+        "title": "Dipping Pools",
+        "description": "Natural pools for cooling off after the sauna. Designed in natural materials and surrounded by greenery."
+      },
+      "outdoorBath": {
+        "title": "Outdoor Baths",
+        "description": "Bathing outdoors with views over the landscape. Warm up under the stars."
+      },
+      "expandedSauna": {
+        "title": "Expanded Sauna Area",
+        "description": "Multiple saunas in different sizes and temperatures, placed at the forest edge."
+      },
+      "vipLeisure": {
+        "title": "VIP Leisure",
+        "description": "An exclusive wellness area in the northern part of the grounds with private access."
+      },
+      "leisure2": {
+        "title": "Leisure South",
+        "description": "A secondary retreat area in the southern part with saunas and pools."
+      }
+    },
+    "ritual": {
+      "title": "The Ritual",
+      "steps": [
+        { "title": "Warm up", "description": "Let the heat penetrate in the sauna. We heat up in the afternoon and evening." },
+        { "title": "Cool down", "description": "Dip in cold water, jump in the sea, or just breathe fresh air." },
+        { "title": "Relax", "description": "Take a break. Drink water, beer from the brewery, or just sit quietly." },
+        { "title": "Repeat", "description": "Find your own rhythm. Repeat as many times as you like." }
+      ]
+    },
+    "cta": {
+      "title": "Ready to find your calm?",
+      "button": "Enquire stay with spa"
+    }
+  },
+  "adventures": {
+    "meta": {
+      "title": "Adventures & Exploration – ØLIV",
+      "description": "Playgrounds, tree climbing and forest adventures at ØLIV, Bornholm. Nature experiences for the whole family."
+    },
+    "hero": {
+      "title": "Adventures & Exploration",
+      "subtitle": "Nature as playground. Climb, explore and discover — for young and old."
+    },
+    "intro": {
+      "title": "Nature awaits",
+      "text1": "ØLIV's grounds offer adventures for all ages. From safe playgrounds to challenging tree climbing and forest adventures.",
+      "text2": "Everything is designed to bring you closer to nature — no screens, no noise, just earth under your feet and sky above."
+    },
+    "facilities": {
+      "playAreas": {
+        "title": "Play Areas",
+        "description": "Natural playgrounds with climbing equipment, sandboxes and creative play stations built from wood and natural materials."
+      },
+      "woodlandPlayground": {
+        "title": "Woodland Playground",
+        "description": "An adventure playground deep in the forest with treetop huts, suspension bridges and exploration trails."
+      },
+      "zipline": {
+        "title": "Zipline & Tree Climbing",
+        "description": "Soar above the forest floor on a zipline or climb in the treetops with professional equipment and safety."
+      },
+      "trails": {
+        "title": "Nature Trails",
+        "description": "Explore the grounds and surrounding forests on marked trails with information boards about flora and fauna."
+      }
+    },
+    "cta": {
+      "title": "Ready for adventure?",
+      "button": "Enquire stay"
+    }
+  },
+  "art": {
+    "meta": {
+      "title": "Art & Reflection – ØLIV",
+      "description": "Art installations, illuminated paths and sculptures in nature at ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Art & Reflection",
+      "subtitle": "Where nature meets art. Installations, light and sculptures in the Bornholm landscape."
+    },
+    "intro": {
+      "title": "Art in nature",
+      "text1": "ØLIV dreams of integrating art into the landscape. Installations that merge with nature, illuminated paths that guide you through the forest, and sculptures that invite reflection.",
+      "text2": "Art & Reflection is about creating moments of wonder — places where you stop and see the world a little differently."
+    },
+    "facilities": {
+      "installations": {
+        "title": "Art Installations",
+        "description": "Site-specific installations using light, water, glass and natural materials to create unique experiences."
+      },
+      "lightPaths": {
+        "title": "Illuminated Paths",
+        "description": "Paths lit by subtle light installations that transform the forest into a magical landscape after dark."
+      },
+      "sculptureGate": {
+        "title": "Sculpture & Ocean Gate",
+        "description": "A monumental sculpture framing the view of the Baltic Sea, marking the transition from land to sea."
+      }
+    },
+    "cta": {
+      "title": "Follow our journey",
+      "button": "Subscribe to newsletter"
+    }
+  },
+  "dining": {
+    "meta": {
+      "title": "Natural Dining & Living – ØLIV",
+      "description": "Greenhouse dining, edible gardens and farm-to-table experiences at ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Natural Dining & Living",
+      "subtitle": "From soil to table. Greenhouses, edible gardens and outdoor dining in natural surroundings."
+    },
+    "intro": {
+      "title": "Farm-to-table at ØLIV",
+      "text1": "Food at ØLIV is about closeness — to the ingredients, to nature, to the season. We dream of greenhouses where you dine surrounded by plants, edible gardens you can pick from, and outdoor dining under the open sky.",
+      "text2": "Everything grows from a philosophy of sustainability, local production and respect for nature's rhythm."
+    },
+    "facilities": {
+      "greenhouse": {
+        "title": "Greenhouse Dining",
+        "description": "Dine in a greenhouse surrounded by growing plants and herbs. A unique dining experience where food meets garden."
+      },
+      "outdoorDining": {
+        "title": "Outdoor Dining",
+        "description": "Long tables in nature with food made from local ingredients. Perfect for communal dining and seasonal events."
+      },
+      "editableGarden": {
+        "title": "Edible Garden",
+        "description": "A garden you can explore and pick from. Herbs, vegetables and berries that follow the season."
+      },
+      "breakfastTerrace": {
+        "title": "Breakfast Terrace",
+        "description": "Start your day with views over the landscape. Local ingredients, freshly baked bread and eggs from the farm."
+      },
+      "sunsetTerrace": {
+        "title": "Sunset Terrace",
+        "description": "A west-facing terrace designed for enjoying the sunset with a glass of ØLIV Brew."
+      }
+    },
+    "philosophy": {
+      "title": "From soil to table",
+      "text": "Everything we serve has a story. We know the farmers, we know the soil, and we respect the season. It's not about fancy dishes — it's about honesty on the plate."
+    },
+    "cta": {
+      "title": "Ready to taste ØLIV?",
+      "button": "Enquire stay"
+    }
+  },
+  "events": {
+    "meta": {
+      "title": "Events & Celebrations – ØLIV",
+      "description": "Midsummer, weddings, Christmas and seasonal events at ØLIV, Bornholm. Celebrate in nature."
+    },
+    "hero": {
+      "title": "Events & Celebrations",
+      "subtitle": "Celebrate under the open sky. Seasonal events, weddings and gatherings in natural surroundings."
+    },
+    "intro": {
+      "title": "Celebration in nature",
+      "text1": "ØLIV is the setting for celebrations that truly resonate. From midsummer bonfires at sunset to intimate weddings in the farm's garden. We create the framework — nature does the rest.",
+      "text2": "Our vision is to offer unique event experiences in authentic surroundings, where the atmosphere comes from the place itself."
+    },
+    "eventTypes": {
+      "midsummer": {
+        "title": "Midsummer",
+        "description": "Celebrate the longest day with bonfires, music and community. A magical evening on the farm with views over the fields."
+      },
+      "christmas": {
+        "title": "Christmas at ØLIV",
+        "description": "Cosiness, mulled wine and quiet days. Experience a traditional Danish Christmas on a farm by the sea."
+      },
+      "weddings": {
+        "title": "Weddings",
+        "description": "Say yes in natural surroundings. Intimate ceremonies in the garden, dinner in the greenhouse or under the stars."
+      },
+      "corporate": {
+        "title": "Corporate Events",
+        "description": "Team building, retreats and meetings in calm surroundings. Far from the office, close to nature."
+      }
+    },
+    "venues": {
+      "eventLawn": {
+        "title": "Event Lawn",
+        "description": "An open lawn with views over the Baltic Sea. Perfect for large celebrations under the open sky."
+      },
+      "forestSetting": {
+        "title": "Forest Setting",
+        "description": "Events at the forest edge with natural coverage and intimate atmosphere."
+      }
+    },
+    "calendar": {
+      "title": "Seasonal events",
+      "spring": "Spring: Easter brunch, nature walks",
+      "summer": "Summer: Midsummer, outdoor dining",
+      "autumn": "Autumn: Harvest festival, brewing evenings, sauna rituals",
+      "winter": "Winter: Christmas, New Year, winter retreat"
+    },
+    "cta": {
+      "title": "Plan your event",
+      "button": "Contact us",
+      "note": "We'll get back to you within 48 hours with suggestions and options."
+    }
+  },
+  "grounds": {
+    "meta": {
+      "title": "The Grounds – ØLIV",
+      "description": "Explore ØLIV's grounds on Bornholm. Zones, gateways, trail systems and nature."
+    },
+    "hero": {
+      "title": "The Grounds",
+      "subtitle": "A historic farm that grows. Explore the different zones, paths and spaces at ØLIV."
+    },
+    "intro": {
+      "title": "A place that grows",
+      "text1": "ØLIV's grounds are in constant development. From the historic farm at the centre, new zones emerge — each area designed with respect for nature and the spirit of the place.",
+      "text2": "The grounds are conceived as a journey: you arrive through a gateway, move through the landscape, and discover new experiences along the way."
+    },
+    "zones": {
+      "title": "Experience Zones",
+      "courtyard": {
+        "title": "The Courtyard",
+        "description": "The heart of ØLIV. The historic farmyard connects all buildings and is the gathering point for guests."
+      },
+      "gateway": {
+        "title": "Gateway",
+        "description": "The entrance to ØLIV. A transition from everyday life to calm, designed as a portal to the experience."
+      }
+    },
+    "distances": {
+      "title": "Distances",
+      "coast": "300 m to the coast",
+      "ronne": "15 min to Rønne",
+      "ystad": "1 hour by ferry from Ystad"
+    },
+    "cta": {
+      "title": "Come and experience it yourself",
+      "button": "Enquire stay"
+    }
+  },
+  "vision": {
+    "title": "Our Journey",
+    "subtitle": "From historic farm to a unique experience destination. ØLIV grows — step by step, with respect for the place.",
+    "milestones": {
+      "origin": {
+        "year": "1780",
+        "title": "Lærkegaard founded",
+        "description": "A traditional Bornholm farm with half-timber, lime-washed walls and thatched roof."
+      },
+      "today": {
+        "year": "Now",
+        "title": "ØLIV is born",
+        "description": "The farm opens for guests with 3 rooms, farm sauna and ØLIV Brew microbrewery."
+      },
+      "near": {
+        "year": "2026",
+        "title": "First expansion",
+        "description": "New hotel rooms, expanded sauna area, dipping pools, greenhouse dining, play areas and seasonal events."
+      },
+      "dream": {
+        "year": "The Dream",
+        "title": "The full vision",
+        "description": "VIP cabins, 5 gateways, art installations, woodland playground, event lawn with sea view and fully developed retreat."
+      }
+    }
+  },
+  "experiencesOverview": {
+    "meta": {
+      "title": "Experiences – ØLIV",
+      "description": "All experiences at ØLIV, Bornholm. Leisure, adventures, art and brewery."
+    },
+    "hero": {
+      "title": "Experiences at ØLIV",
+      "subtitle": "Four worlds to explore. From quiet retreat to forest adventure, from art in nature to beer brewed by the coast."
     }
   }
 }

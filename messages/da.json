@@ -8,6 +8,13 @@
     "spa": "Spa & Oplevelser",
     "brewery": "ØLIV Brew",
     "about": "Om os",
+    "experiences": "Oplevelser",
+    "leisure": "Leisure & Retreat",
+    "adventures": "Eventyr",
+    "artNav": "Kunst & Refleksion",
+    "dining": "Dining",
+    "events": "Events",
+    "grounds": "Grunden",
     "bookStay": "Forespørg ophold"
   },
   "hero": {
@@ -116,11 +123,45 @@
     "cta": "Forespørg ophold",
     "ctaNote": "Vi vender tilbage inden 24 timer med ledighed og tilbud"
   },
+  "materials": {
+    "overline": "Arkitektur & Materialer",
+    "title": "Bygget med respekt for historien",
+    "subtitle": "Hvert materiale fortæller en historie. Fra kalkede vægge og tungt egetømmer til pigsten og stråtag — gården er et levende monument over dansk byggetradition.",
+    "architecture": {
+      "imageAlt": "ØLIV gårdens arkitektur",
+      "label": "Arkitektur",
+      "title": "Bornholmsk bindingsværk fra 1780",
+      "detailLabel1": "Konstruktion",
+      "detail1": "Klassisk dansk bindingsværk med solide egetømmerstolper og kalkede tavl. Hver bjælke bærer spor af århundreders håndværk.",
+      "detailLabel2": "Restaurering",
+      "detail2": "Omhyggeligt restaureret med respekt for de originale teknikker. Moderne komfort bag historiske vægge.",
+      "detailLabel3": "Bæredygtighed",
+      "detail3": "Naturlige materialer, solceller integreret diskret, og en filosofi om at bevare frem for at erstatte."
+    },
+    "kalk": {
+      "title": "Kalkede vægge",
+      "description": "Traditionel kalkning giver de karakteristiske hvide vægge deres varme, levende overflade."
+    },
+    "timber": {
+      "title": "Egetømmer",
+      "description": "Massivt egetømmer i konstruktionen — patineret af tid og vejr til en dyb, varm farve."
+    },
+    "stone": {
+      "title": "Pigsten & granit",
+      "description": "Bornholmsk granit og pigsten i gulve og stier forbinder gården med øens geologi."
+    },
+    "straw": {
+      "title": "Stråtag",
+      "description": "Det klassiske stråtag isolerer naturligt og giver gården dens unikke silhuet mod himlen."
+    },
+    "quote": "Vi bygger ikke nyt — vi bevarer det gamle og lader det leve videre.",
+    "quoteAttribution": "ØLIV · Filosofi"
+  },
   "place": {
     "title": "300 meter fra Østersøen",
     "text1": "Bornholm er anderledes. Øen har sit eget lys, sin egen rytme og sin egen atmosfære. Her er afstanden til Sverige kortere end til København, og naturen er altid tæt på.",
-    "text2": "ØLIV ligger midt i det Bornholmske landskab, hvor gårdslivet mødes med havet, og roen med naturens rytmer. Det er et sted hvor du kan mærke forskellen – hvor tempoet sænkes, og hvor du kan være til stede.",
-    "text3": "Kom og oplev autentisk farm hospitality på en lille gård ved havet. Uden shows, uden overdrivelser – bare godt håndværk og ægte oplevelser."
+    "text2": "ØLIV ligger midt i det Bornholmske landskab, hvor gårdslivet mødes med havet, og roen med naturens rytmer. Det er et sted hvor du kan mærke forskellen — hvor tempoet sænkes, og hvor du kan være til stede.",
+    "text3": "Kom og oplev autentisk farm hospitality på en lille gård ved havet. Uden shows, uden overdrivelser — bare godt håndværk og ægte oplevelser."
   },
   "press": {
     "title": "I pressen",
@@ -158,7 +199,13 @@
       "accommodation": "Overnatning",
       "spa": "Spa",
       "brewery": "Bryggeri",
-      "about": "Om os"
+      "about": "Om os",
+      "leisure": "Leisure & Retreat",
+      "adventures": "Eventyr",
+      "art": "Kunst & Refleksion",
+      "dining": "Dining",
+      "events": "Events",
+      "grounds": "Grunden"
     }
   },
   "brewery": {
@@ -450,6 +497,335 @@
         "message": "Besked",
         "submit": "Send besked"
       }
+    }
+  },
+  "status": {
+    "available": "Tilgængelig",
+    "coming2026": "Åbner 2026",
+    "comingDream": "Kommende"
+  },
+  "zones": {
+    "title": "Oplev ØLIV",
+    "subtitle": "Seks unikke oplevelseszoner — fra ro og retreat til eventyr og fejring.",
+    "leisure": {
+      "title": "Leisure & Retreat",
+      "description": "Saunaer, dipping pools og udendørs bade i naturlige omgivelser."
+    },
+    "adventures": {
+      "title": "Eventyr & Udforskning",
+      "description": "Legepladser, træklatring og skov-eventyr for hele familien."
+    },
+    "celebrations": {
+      "title": "Fejringer",
+      "description": "Sankt Hans, midsommer, bryllupper og sæsonbegivenheder under åben himmel."
+    },
+    "dining": {
+      "title": "Natur, Mad & Have",
+      "description": "Drivhus-dining, spiselig have og farm-to-table oplevelser."
+    },
+    "art": {
+      "title": "Kunst & Refleksion",
+      "description": "Kunstinstallationer, lysende stier og skulpturer i naturen."
+    },
+    "brewery": {
+      "title": "ØLIV Brew",
+      "description": "Mikrobryggeri med smagninger, rundvisninger og øl brygget på lokale råvarer."
+    }
+  },
+  "leisure": {
+    "meta": {
+      "title": "Leisure & Retreat – ØLIV",
+      "description": "Saunaer, dipping pools og udendørs bade. Find ro i naturlige omgivelser på ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Leisure & Retreat",
+      "subtitle": "Varme, kulde og stilhed. Et sted hvor kroppen lander, og tankerne får ro."
+    },
+    "intro": {
+      "title": "Ro for krop og sind",
+      "text1": "Leisure & Retreat på ØLIV er en samling af steder designet til afslapning og tilstedeværelse. Fra den intime gårdsauna til kommende dipping pools og udendørs bade.",
+      "text2": "Alt er tænkt i harmoni med naturen — træ, sten, vand og den bornholmske luft."
+    },
+    "facilities": {
+      "sauna": {
+        "title": "Gårdsauna",
+        "description": "Vores traditionelle træsauna med plads til få gæster ad gangen. Varm op, køl ned i koldtvand, og mærk roen."
+      },
+      "dippingPool": {
+        "title": "Dipping Pools",
+        "description": "Naturlige pools til afkøling efter saunaen. Designet i naturmaterialer og omgivet af grønt."
+      },
+      "outdoorBath": {
+        "title": "Udendørs Bad",
+        "description": "Bade i det fri med udsigt over landskabet. Varm op under stjernerne."
+      },
+      "expandedSauna": {
+        "title": "Udvidet Sauna-område",
+        "description": "Flere saunaer i forskellige størrelser og temperaturer, placeret i skovkanten."
+      },
+      "vipLeisure": {
+        "title": "VIP Leisure",
+        "description": "Et eksklusivt wellness-område i den nordlige del af grunden med privat adgang."
+      },
+      "leisure2": {
+        "title": "Leisure Syd",
+        "description": "Et sekundært retreat-område i den sydlige del med saunaer og pools."
+      }
+    },
+    "ritual": {
+      "title": "Ritualet",
+      "steps": [
+        { "title": "Varm op", "description": "Lad varmen trænge igennem i saunaen. Vi tænder op om eftermiddagen og aftenen." },
+        { "title": "Køl ned", "description": "Dyp i koldtvand, spring i havet, eller bare træk frisk luft." },
+        { "title": "Slap af", "description": "Tag en pause. Drik vand, øl fra bryggeriet, eller sid stille." },
+        { "title": "Gentag", "description": "Find din egen rytme. Gentag så mange gange du vil." }
+      ]
+    },
+    "cta": {
+      "title": "Klar til at finde roen?",
+      "button": "Forespørg ophold med spa"
+    }
+  },
+  "adventures": {
+    "meta": {
+      "title": "Eventyr & Udforskning – ØLIV",
+      "description": "Legepladser, træklatring og skov-eventyr på ØLIV, Bornholm. Naturoplevelser for hele familien."
+    },
+    "hero": {
+      "title": "Eventyr & Udforskning",
+      "subtitle": "Naturen som legeplads. Klatre, udforske og opdage — for store og små."
+    },
+    "intro": {
+      "title": "Naturen venter",
+      "text1": "ØLIV's grund byder på eventyr for alle aldre. Fra sikre legepladser til udfordrende træklatring og skov-eventyr.",
+      "text2": "Alt er designet til at bringe jer tættere på naturen — uden skærme, uden støj, bare jord under fødderne og himmel over hovedet."
+    },
+    "facilities": {
+      "playAreas": {
+        "title": "Legeområder",
+        "description": "Naturlige legepladser med klatreredskaber, sandkasser og kreative legestationer bygget i træ og naturmaterialer."
+      },
+      "woodlandPlayground": {
+        "title": "Skovlegeplads",
+        "description": "En eventyrlegeplads dybt i skoven med trætophytter, hængebroer og udforskningsstier."
+      },
+      "zipline": {
+        "title": "Zipline & Træklatring",
+        "description": "Svæv over skovbunden på zipline eller klatre i trætoppene med professionelt udstyr og sikkerhed."
+      },
+      "trails": {
+        "title": "Naturstier",
+        "description": "Udforsk grunken og de omgivende skove på markerede stier med informationstavler om flora og fauna."
+      }
+    },
+    "cta": {
+      "title": "Klar til eventyr?",
+      "button": "Forespørg ophold"
+    }
+  },
+  "art": {
+    "meta": {
+      "title": "Kunst & Refleksion – ØLIV",
+      "description": "Kunstinstallationer, lysende stier og skulpturer i naturen på ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Kunst & Refleksion",
+      "subtitle": "Hvor natur møder kunst. Installationer, lys og skulpturer i det bornholmske landskab."
+    },
+    "intro": {
+      "title": "Kunst i naturen",
+      "text1": "ØLIV drømmer om at integrere kunst i landskabet. Installationer der smelter sammen med naturen, lysende stier der guider dig gennem skoven, og skulpturer der inviterer til eftertanke.",
+      "text2": "Kunst & Refleksion handler om at skabe øjeblikke af undren — steder hvor du stopper op og ser verden lidt anderledes."
+    },
+    "facilities": {
+      "installations": {
+        "title": "Kunstinstallationer",
+        "description": "Stedsspecifikke installationer der bruger lys, vand, glas og naturmaterialer til at skabe unikke oplevelser."
+      },
+      "lightPaths": {
+        "title": "Lysende Stier",
+        "description": "Stier belyst af subtile lysinstallationer der forvandler skoven til et magisk landskab efter mørkets frembrud."
+      },
+      "sculptureGate": {
+        "title": "Skulptur & Ocean Gate",
+        "description": "En monumental skulptur der rammer udsigten over Østersøen og markerer overgangen fra land til hav."
+      }
+    },
+    "cta": {
+      "title": "Følg vores rejse",
+      "button": "Tilmeld nyhedsbrev"
+    }
+  },
+  "dining": {
+    "meta": {
+      "title": "Natur, Mad & Have – ØLIV",
+      "description": "Drivhus-dining, spiselig have og farm-to-table oplevelser på ØLIV, Bornholm."
+    },
+    "hero": {
+      "title": "Natur, Mad & Have",
+      "subtitle": "Fra jord til bord. Drivhuse, spiselige haver og outdoor dining i naturlige omgivelser."
+    },
+    "intro": {
+      "title": "Farm-to-table på ØLIV",
+      "text1": "Mad på ØLIV handler om nærhed — til råvarerne, til naturen, til sæsonen. Vi drømmer om drivhuse hvor du spiser omgivet af planter, spiselige haver du kan plukke fra, og udendørs spisning under åben himmel.",
+      "text2": "Alt gror fra en filosofi om bæredygtighed, lokal produktion og respekt for naturens rytme."
+    },
+    "facilities": {
+      "greenhouse": {
+        "title": "Drivhus Dining",
+        "description": "Spis i et drivhus omgivet af voksende planter og urter. En unik dining-oplevelse hvor maden møder haven."
+      },
+      "outdoorDining": {
+        "title": "Outdoor Dining",
+        "description": "Langborde i naturen med mad lavet af lokale råvarer. Perfekt til fællesspisning og sæsonevents."
+      },
+      "editableGarden": {
+        "title": "Spiselig Have",
+        "description": "En have du kan udforske og plukke fra. Urter, grøntsager og bær der følger sæsonen."
+      },
+      "breakfastTerrace": {
+        "title": "Morgenmadsterrasse",
+        "description": "Start dagen med udsigt over landskabet. Lokale råvarer, friskbagt brød og æg fra gården."
+      },
+      "sunsetTerrace": {
+        "title": "Solnedgangsterrasse",
+        "description": "En terrasse vendt mod vest, designet til at nyde solnedgangen med et glas ØLIV Brew."
+      }
+    },
+    "philosophy": {
+      "title": "Fra jord til bord",
+      "text": "Alt vi serverer har en historie. Vi kender bønderne, vi kender jorden, og vi respekterer sæsonen. Det handler ikke om fancy retter — det handler om ærlighed på tallerkenen."
+    },
+    "cta": {
+      "title": "Klar til at smage ØLIV?",
+      "button": "Forespørg ophold"
+    }
+  },
+  "events": {
+    "meta": {
+      "title": "Events & Fejringer – ØLIV",
+      "description": "Sankt Hans, bryllupper, jul og sæsonbegivenheder på ØLIV, Bornholm. Fejr i naturen."
+    },
+    "hero": {
+      "title": "Events & Fejringer",
+      "subtitle": "Fejr under åben himmel. Sæsonbegivenheder, bryllupper og sammenkomster i naturlige omgivelser."
+    },
+    "intro": {
+      "title": "Fejring i naturen",
+      "text1": "ØLIV er rammen om fejringer der mærkes. Fra Sankt Hans-bål ved solnedgang til intime bryllupper i gårdens have. Vi skaber rammerne — naturen gør resten.",
+      "text2": "Vores vision er at tilbyde unikke event-oplevelser i autentiske omgivelser, hvor stemningen kommer fra stedet selv."
+    },
+    "eventTypes": {
+      "midsummer": {
+        "title": "Sankt Hans & Midsommer",
+        "description": "Fejr den længste dag med bål, musik og fællesskab. En magisk aften på gården med udsigt over markerne."
+      },
+      "christmas": {
+        "title": "Jul på ØLIV",
+        "description": "Hygge, glögg og stille dage. Oplev en traditionel dansk jul på en gård ved havet."
+      },
+      "weddings": {
+        "title": "Bryllupper",
+        "description": "Sig ja i naturlige omgivelser. Intime ceremonier i haven, festmiddage i drivhuset eller under stjernerne."
+      },
+      "corporate": {
+        "title": "Firmaevents",
+        "description": "Teambuilding, retreats og møder i rolige omgivelser. Langt fra kontoret, tæt på naturen."
+      }
+    },
+    "venues": {
+      "eventLawn": {
+        "title": "Event Lawn",
+        "description": "En åben plæne med udsigt over Østersøen. Perfekt til store fejringer under åben himmel."
+      },
+      "forestSetting": {
+        "title": "Skov-setting",
+        "description": "Events i skovkanten med naturlig overdækning og intim atmosfære."
+      }
+    },
+    "calendar": {
+      "title": "Sæsonens events",
+      "spring": "Forår: Påskefrokost, naturvandringer",
+      "summer": "Sommer: Sankt Hans, midsommer, outdoor dining",
+      "autumn": "Efterår: Høstfest, brygger-aftener, saunaritualer",
+      "winter": "Vinter: Jul, nytår, vinterretreat"
+    },
+    "cta": {
+      "title": "Planlæg jeres event",
+      "button": "Kontakt os",
+      "note": "Vi vender tilbage inden 48 timer med forslag og muligheder."
+    }
+  },
+  "grounds": {
+    "meta": {
+      "title": "Grunden – ØLIV",
+      "description": "Udforsk ØLIV's grund på Bornholm. Zoner, gateways, stisystemer og natur."
+    },
+    "hero": {
+      "title": "Grunden",
+      "subtitle": "En historisk gård der vokser. Udforsk de forskellige zoner, stier og rum på ØLIV."
+    },
+    "intro": {
+      "title": "Et sted der vokser",
+      "text1": "ØLIV's grund er under konstant udvikling. Fra den historiske gård i centrum udspringer nye zoner — hvert område designet med respekt for naturen og stedets ånd.",
+      "text2": "Grunden er tænkt som en rejse: du ankommer gennem en gateway, bevæger dig gennem landskabet, og opdager nye oplevelser undervejs."
+    },
+    "zones": {
+      "title": "Oplevelseszoner",
+      "courtyard": {
+        "title": "Gårdspladsen",
+        "description": "Hjertet af ØLIV. Den historiske gårdsplads forbinder alle bygninger og er samlingspunkt for gæster."
+      },
+      "gateway": {
+        "title": "Gateway",
+        "description": "Indgangen til ØLIV. En overgang fra hverdagen til ro, designet som en portal til oplevelsen."
+      }
+    },
+    "distances": {
+      "title": "Afstande",
+      "coast": "300 m til kysten",
+      "ronne": "15 min til Rønne",
+      "ystad": "1 time med færge fra Ystad"
+    },
+    "cta": {
+      "title": "Kom og oplev det selv",
+      "button": "Forespørg ophold"
+    }
+  },
+  "vision": {
+    "title": "Vores Rejse",
+    "subtitle": "Fra historisk gård til et unikt oplevelsessted. ØLIV vokser — trin for trin, med respekt for stedet.",
+    "milestones": {
+      "origin": {
+        "year": "1780",
+        "title": "Lærkegaard grundlægges",
+        "description": "En traditionel bornholmsk gård med bindingsværk, kalkede vægge og stråtag."
+      },
+      "today": {
+        "year": "Nu",
+        "title": "ØLIV fødes",
+        "description": "Gården åbner for gæster med 3 værelser, gårdsauna og ØLIV Brew mikrobryggeri."
+      },
+      "near": {
+        "year": "2026",
+        "title": "Første udvidelse",
+        "description": "Nye hotelværelser, udvidet sauna-område, dipping pools, drivhus-dining, play areas og sæsonevents."
+      },
+      "dream": {
+        "year": "Drømmen",
+        "title": "Den fulde vision",
+        "description": "VIP cabins, 5 gateways, kunstinstallationer, skovlegeplads, event lawn med havudsigt og fuldt udbygget retreat."
+      }
+    }
+  },
+  "experiencesOverview": {
+    "meta": {
+      "title": "Oplevelser – ØLIV",
+      "description": "Alle oplevelser på ØLIV, Bornholm. Leisure, eventyr, kunst og bryggeri."
+    },
+    "hero": {
+      "title": "Oplevelser på ØLIV",
+      "subtitle": "Fire verdener at udforske. Fra stille retreat til skov-eventyr, fra kunst i naturen til øl brygget ved kysten."
     }
   }
 }

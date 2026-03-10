@@ -6,108 +6,105 @@ import { Link } from '@/i18n/routing';
 export const Footer = () => {
   const t = useTranslations('footer');
 
-  const footerLinks = [
-    { href: '/', label: t('links.home') },
-    { href: '/overnatning', label: t('links.accommodation') },
-    { href: '/spa', label: t('links.spa') },
-    { href: '/bryggeri', label: t('links.brewery') },
-    { href: '/om-os', label: t('links.about') },
-  ];
-
   return (
-    <footer className="bg-[#1c1a17] text-[#b8a890] py-16 lg:py-20 relative">
-      {/* Decorative top border - like timber beam */}
-      <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#4a4238] to-transparent" />
-      
-      <div className="max-w-7xl mx-auto px-8 lg:px-12">
-        <div className="grid lg:grid-cols-3 gap-12 lg:gap-16 mb-16">
+    <footer className="bg-[#2d2820] text-[#9a9080] pt-20 pb-10" role="contentinfo">
+      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
           {/* Brand */}
-          <div>
-            <Link
-              href="/"
-              className="font-display text-2xl tracking-[0.2em] uppercase text-[#f4f2eb] mb-4 block"
-            >
+          <div className="lg:col-span-2">
+            <Link href="/" className="font-display text-2xl tracking-[0.15em] uppercase text-[#f4f2eb] mb-4 block">
               ØLIV
             </Link>
-            <p className="text-sm font-light leading-relaxed text-[#9a9080]">
+            <p className="text-sm leading-relaxed max-w-xs">
               {t('tagline')}
             </p>
-            <div className="mt-6 flex items-center gap-2 text-[10px] tracking-[0.15em] uppercase text-[#8a7a6a]">
-              <span>✦</span>
-              <span>Grundlagt Anno 1780</span>
-              <span>✦</span>
+          </div>
+
+          {/* Ophold & Oplevelser */}
+          <div>
+            <h4 className="text-[11px] tracking-[0.2em] uppercase text-[#f4f2eb] mb-4">
+              {t('links.accommodation')}
+            </h4>
+            <div className="flex flex-col gap-2.5">
+              <Link href="/overnatning" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.accommodation')}
+              </Link>
+              <Link href="/oplevelser/leisure" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.leisure')}
+              </Link>
+              <Link href="/oplevelser/eventyr" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.adventures')}
+              </Link>
+              <Link href="/oplevelser/kunst" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.art')}
+              </Link>
+              <Link href="/bryggeri" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.brewery')}
+              </Link>
             </div>
           </div>
 
-          {/* Links */}
+          {/* Mad & Events */}
           <div>
-            <p className="text-[10px] tracking-[0.2em] uppercase text-[#8a7a6a] mb-6">
-              Sider
-            </p>
-            <nav className="flex flex-col gap-3">
-              {footerLinks.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  className="text-sm font-light text-[#9a9080] hover:text-[#f4f2eb] transition-colors duration-300"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
+            <h4 className="text-[11px] tracking-[0.2em] uppercase text-[#f4f2eb] mb-4">
+              {t('links.dining')} & {t('links.events')}
+            </h4>
+            <div className="flex flex-col gap-2.5">
+              <Link href="/dining" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.dining')}
+              </Link>
+              <Link href="/events" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.events')}
+              </Link>
+              <Link href="/grunden" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.grounds')}
+              </Link>
+            </div>
           </div>
 
-          {/* Contact */}
+          {/* Kontakt */}
           <div>
-            <p className="text-[10px] tracking-[0.2em] uppercase text-[#8a7a6a] mb-6">
-              Kontakt
-            </p>
-            <div className="space-y-3 text-sm font-light text-[#9a9080]">
-              <p>
-                Lærkegårdsvej 5<br />
-                3770 Allinge<br />
-                Bornholm, Danmark
-              </p>
-              <p>
-                <a
-                  href="mailto:hej@oeliv.dk"
-                  className="hover:text-[#f4f2eb] transition-colors duration-300"
-                >
-                  hej@oeliv.dk
-                </a>
-              </p>
-              <p>
-                <a
-                  href="tel:+4512345678"
-                  className="hover:text-[#f4f2eb] transition-colors duration-300"
-                >
-                  +45 12 34 56 78
-                </a>
-              </p>
+            <h4 className="text-[11px] tracking-[0.2em] uppercase text-[#f4f2eb] mb-4">
+              {t('links.about')}
+            </h4>
+            <div className="flex flex-col gap-2.5">
+              <Link href="/om-os" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                {t('links.about')}
+              </Link>
+              <p className="text-sm">Lærkegårdsvej 5</p>
+              <p className="text-sm">3770 Allinge, Bornholm</p>
+              <a href="mailto:hej@oeliv.dk" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                hej@oeliv.dk
+              </a>
+              <a href="tel:+4512345678" className="text-sm hover:text-[#f4f2eb] transition-colors">
+                +45 12 34 56 78
+              </a>
             </div>
           </div>
         </div>
 
         {/* Bottom */}
-        <div className="pt-8 border-t border-[#3a352d] flex flex-col md:flex-row justify-between items-center gap-4">
-          <p className="text-xs text-[#6b5a4a]">
-            © {new Date().getFullYear()} ØLIV. Alle rettigheder forbeholdes.
+        <div className="border-t border-[#4a4238] pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <p className="text-[11px] tracking-[0.1em] text-[#6b5a4a]">
+            &copy; {new Date().getFullYear()} ØLIV. Alle rettigheder forbeholdes.
           </p>
-          <div className="flex gap-6">
+          <div className="flex items-center gap-6">
             <a
               href="https://instagram.com/oeliv"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-xs tracking-[0.1em] uppercase text-[#6b5a4a] hover:text-[#b8a890] transition-colors duration-300"
+              className="text-[11px] tracking-[0.1em] uppercase text-[#6b5a4a] hover:text-[#f4f2eb] transition-colors"
+              aria-label="Instagram"
             >
               Instagram
             </a>
-            <a
-              href="#"
-              className="text-xs tracking-[0.1em] uppercase text-[#6b5a4a] hover:text-[#b8a890] transition-colors duration-300"
+            <span className="text-[#4a4238]">·</span>
+            <Link
+              href="/om-os"
+              className="text-[11px] tracking-[0.1em] uppercase text-[#6b5a4a] hover:text-[#f4f2eb] transition-colors"
             >
               Privatlivspolitik
-            </a>
+            </Link>
           </div>
         </div>
       </div>

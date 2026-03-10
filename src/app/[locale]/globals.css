@@ -1,32 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  /* Historic Danish farmhouse palette - 1700-1800s inspired */
-  /* Kalk, bindingsværk, stråtag, pigsten, naturlige materialer */
+  --ink: #1c1a17;
+  --timber: #2d2820;
+  --earth: #3a352d;
+  --bark: #4a4238;
   
-  --ink: #1c1a17;           /* Aged timber, dark oak */
-  --timber: #2d2820;        /* Bindingsværk timber */
-  --earth: #3a352d;         /* Rich earth, plowed field */
-  --bark: #4a4238;          /* Tree bark, weathered wood */
+  --forest: #3d4a3a;
+  --olive: #4a5a42;
+  --olive-soft: #5a6b50;
+  --sage: #7a8a6e;
+  --moss: #8a9a7a;
   
-  /* Olives & Nature */
-  --forest: #3d4a3a;        /* Deep forest green */
-  --olive: #4a5a42;         /* Classic olive */
-  --olive-soft: #5a6b50;    /* Soft olive */
-  --sage: #7a8a6e;          /* Sage green */
-  --moss: #8a9a7a;          /* Moss on stone */
+  --clay: #8a7a6a;
+  --stone: #9a9080;
+  --wheat: #b8a890;
+  --sand: #c8c0b0;
+  --linen: #ddd8cc;
+  --kalk: #e8e4da;
+  --cream: #f4f2eb;
+  --ivory: #faf9f5;
   
-  /* Warm naturals - kalk, ler, sand */
-  --clay: #8a7a6a;          /* Terracotta clay */
-  --stone: #9a9080;         /* Pigsten, cobblestone */
-  --wheat: #b8a890;         /* Wheat, straw */
-  --sand: #c8c0b0;          /* Sandy path */
-  --linen: #ddd8cc;         /* Natural linen */
-  --kalk: #e8e4da;          /* Kalket væg, lime wash */
-  --cream: #f4f2eb;         /* Aged cream */
-  --ivory: #faf9f5;         /* Soft ivory */
-  
-  /* Accent - copper & brass from old fixtures */
   --copper: #a67c5b;
   --brass: #9a8a5a;
 }
@@ -43,15 +37,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Selection */
 ::selection {
   background-color: var(--wheat);
   color: var(--ink);
 }
 
-/* Scrollbar - aged wood feel */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -60,14 +52,13 @@ body {
 
 ::-webkit-scrollbar-thumb {
   background: var(--stone);
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--bark);
 }
 
-/* Custom utilities */
 @layer utilities {
   .font-display {
     font-family: var(--font-display), 'Times New Roman', serif;
@@ -81,7 +72,6 @@ body {
     letter-spacing: 0.01em;
   }
   
-  /* Text colors */
   .text-ink { color: var(--ink); }
   .text-timber { color: var(--timber); }
   .text-earth { color: var(--earth); }
@@ -93,7 +83,6 @@ body {
   .text-wheat { color: var(--wheat); }
   .text-clay { color: var(--clay); }
   
-  /* Background colors */
   .bg-cream { background-color: var(--cream); }
   .bg-ivory { background-color: var(--ivory); }
   .bg-kalk { background-color: var(--kalk); }
@@ -104,17 +93,14 @@ body {
   .bg-forest { background-color: var(--forest); }
   .bg-olive { background-color: var(--olive); }
   
-  /* Borders */
   .border-sand { border-color: var(--sand); }
   .border-linen { border-color: var(--linen); }
   .border-kalk { border-color: var(--kalk); }
   .border-olive { border-color: var(--olive); }
   
-  /* Elegant letter spacing */
   .tracking-elegant { letter-spacing: 0.2em; }
   .tracking-wide-elegant { letter-spacing: 0.15em; }
   
-  /* Luxe transitions */
   .transition-luxe {
     transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
   }
@@ -124,7 +110,10 @@ body {
   }
 }
 
-/* Animations - subtle and refined */
+/* ========================================
+   SCROLL REVEAL ANIMATIONS
+   ======================================== */
+
 @keyframes fadeIn {
   from { opacity: 0; }
   to { opacity: 1; }
@@ -133,7 +122,7 @@ body {
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(30px);
+    transform: translateY(40px);
   }
   to {
     opacity: 1;
@@ -144,7 +133,7 @@ body {
 @keyframes fadeInScale {
   from {
     opacity: 0;
-    transform: scale(0.98);
+    transform: scale(0.95);
   }
   to {
     opacity: 1;
@@ -155,7 +144,7 @@ body {
 @keyframes slideInLeft {
   from {
     opacity: 0;
-    transform: translateX(-20px);
+    transform: translateX(-40px);
   }
   to {
     opacity: 1;
@@ -163,9 +152,79 @@ body {
   }
 }
 
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes revealLine {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
 @keyframes gentlePulse {
   0%, 100% { opacity: 0.4; }
   50% { opacity: 0.8; }
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1.02);
+  }
+  50% {
+    transform: scale(1.08);
+  }
+  100% {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes floatVertical {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes drawLine {
+  from { stroke-dashoffset: 1000; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes maskReveal {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+@keyframes maskRevealVertical {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
 }
 
 .animate-fadeIn {
@@ -184,21 +243,107 @@ body {
   animation: slideInLeft 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
 }
 
+.animate-slideInRight {
+  animation: slideInRight 0.8s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
 .animate-gentlePulse {
   animation: gentlePulse 3s ease-in-out infinite;
 }
 
-/* Stagger delays - longer for elegance */
-.delay-100 { animation-delay: 0.1s; }
-.delay-200 { animation-delay: 0.2s; }
-.delay-300 { animation-delay: 0.3s; }
-.delay-400 { animation-delay: 0.4s; }
-.delay-500 { animation-delay: 0.5s; }
-.delay-600 { animation-delay: 0.6s; }
-.delay-700 { animation-delay: 0.7s; }
-.delay-800 { animation-delay: 0.8s; }
+.animate-kenBurns {
+  animation: kenBurns 20s ease-out forwards;
+}
 
-/* Image hover effect - subtle zoom */
+.animate-kenBurnsSlow {
+  animation: kenBurnsSlow 30s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: floatVertical 6s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+.animate-maskReveal {
+  animation: maskReveal 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-maskRevealVertical {
+  animation: maskRevealVertical 1.2s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+.animate-revealLine {
+  transform-origin: left;
+  animation: revealLine 1s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Scroll-reveal base states */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 1s cubic-bezier(0.4, 0, 0.2, 1),
+              transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.reveal-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger delays */
+.delay-100 { animation-delay: 0.1s; transition-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; transition-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; transition-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; transition-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; transition-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; transition-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; transition-delay: 0.7s; }
+.delay-800 { animation-delay: 0.8s; transition-delay: 0.8s; }
+
+/* ========================================
+   IMAGE & HOVER EFFECTS
+   ======================================== */
+
 .image-hover {
   overflow: hidden;
 }
@@ -211,7 +356,28 @@ body {
   transform: scale(1.05);
 }
 
-/* Link underline animation */
+.image-reveal {
+  overflow: hidden;
+  position: relative;
+}
+
+.image-reveal::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--cream);
+  transform-origin: right;
+  transition: transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.image-reveal.revealed::after {
+  transform: scaleX(0);
+}
+
+/* ========================================
+   LINK & BUTTON STYLES
+   ======================================== */
+
 .link-underline {
   position: relative;
 }
@@ -231,7 +397,6 @@ body {
   width: 100%;
 }
 
-/* Elegant button styles */
 .btn-elegant {
   position: relative;
   overflow: hidden;
@@ -245,7 +410,7 @@ body {
   left: -100%;
   width: 100%;
   height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
   transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
@@ -253,9 +418,10 @@ body {
   left: 100%;
 }
 
-/* Historic texture overlays */
+/* ========================================
+   TEXTURES & OVERLAYS
+   ======================================== */
 
-/* Subtle paper/parchment texture */
 .texture-paper::before {
   content: '';
   position: absolute;
@@ -268,7 +434,6 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
 }
 
-/* Grain texture for luxury feel */
 .grain-overlay::before {
   content: '';
   position: fixed;
@@ -276,23 +441,41 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  opacity: 0.025;
+  opacity: 0.02;
   pointer-events: none;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
   z-index: 9999;
 }
 
-/* Decorative elements - inspired by Danish farmhouse details */
+/* ========================================
+   ARCHITECTURAL DECORATIVE ELEMENTS
+   ======================================== */
 
-/* Horizontal rule - like timber beam */
 .divider-timber {
-  height: 2px;
+  height: 1px;
   background: linear-gradient(90deg, transparent, var(--bark), transparent);
   border: none;
   margin: 3rem 0;
 }
 
-/* Decorative corner flourish */
+.divider-architectural {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--wheat), transparent);
+}
+
+.divider-architectural::before {
+  content: '◇';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 10px;
+  color: var(--wheat);
+  background: var(--cream);
+  padding: 0 12px;
+}
+
 .flourish-corner {
   position: relative;
 }
@@ -301,10 +484,11 @@ body {
 .flourish-corner::after {
   content: '';
   position: absolute;
-  width: 40px;
-  height: 40px;
+  width: 50px;
+  height: 50px;
   border-color: var(--wheat);
-  opacity: 0.5;
+  opacity: 0.4;
+  transition: opacity 0.6s ease, width 0.6s ease, height 0.6s ease;
 }
 
 .flourish-corner::before {
@@ -321,7 +505,40 @@ body {
   border-right: 1px solid;
 }
 
-/* Card with aged paper feel */
+.flourish-corner:hover::before,
+.flourish-corner:hover::after {
+  width: 70px;
+  height: 70px;
+  opacity: 0.7;
+}
+
+.arch-frame {
+  position: relative;
+  padding: 2px;
+}
+
+.arch-frame::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--wheat);
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.arch-frame::after {
+  content: '';
+  position: absolute;
+  inset: 8px;
+  border: 1px solid var(--wheat);
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* ========================================
+   CARD & SECTION STYLES
+   ======================================== */
+
 .card-aged {
   background: linear-gradient(135deg, var(--ivory) 0%, var(--cream) 50%, var(--kalk) 100%);
   box-shadow: 
@@ -330,7 +547,36 @@ body {
     inset 0 1px 0 rgba(255,255,255,0.6);
 }
 
-/* Section with kalk/lime wash background */
+.card-material {
+  position: relative;
+  background: var(--ivory);
+  overflow: hidden;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-material:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+}
+
+.card-material::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--olive), var(--copper));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-material:hover::before {
+  transform: scaleX(1);
+}
+
 .section-kalk {
   background: var(--kalk);
   position: relative;
@@ -349,12 +595,14 @@ body {
   pointer-events: none;
 }
 
-/* Dark section - like timber interior */
 .section-timber {
   background: linear-gradient(180deg, var(--timber) 0%, var(--ink) 100%);
 }
 
-/* Quote styling - like old manuscript */
+/* ========================================
+   TYPOGRAPHY ACCENTS
+   ======================================== */
+
 .quote-historic {
   font-style: italic;
   position: relative;
@@ -373,7 +621,22 @@ body {
   opacity: 0.5;
 }
 
-/* Input styling - aged paper feel */
+.text-gradient-gold {
+  background: linear-gradient(135deg, var(--copper), var(--wheat), var(--copper));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-outline {
+  -webkit-text-stroke: 1px var(--wheat);
+  color: transparent;
+}
+
+/* ========================================
+   FORM STYLES
+   ======================================== */
+
 .input-historic {
   background: var(--ivory);
   border: 1px solid var(--linen);
@@ -387,7 +650,6 @@ body {
   outline: none;
 }
 
-/* Badge styling - like wax seal */
 .badge-seal {
   display: inline-flex;
   align-items: center;
@@ -407,4 +669,68 @@ body {
   margin-right: 0.5rem;
   color: var(--olive);
   font-size: 0.6rem;
+}
+
+/* ========================================
+   PARALLAX IMAGE CONTAINER
+   ======================================== */
+
+.parallax-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.parallax-image {
+  position: absolute;
+  inset: -15%;
+  will-change: transform;
+}
+
+/* ========================================
+   COUNTER / NUMBER ANIMATION
+   ======================================== */
+
+.number-accent {
+  font-family: var(--font-display);
+  font-weight: 300;
+  color: var(--olive);
+  line-height: 0.9;
+}
+
+/* ========================================
+   MATERIAL SWATCH STYLES
+   ======================================== */
+
+.material-swatch {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.material-swatch::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, var(--ink) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+.material-swatch:hover::after {
+  opacity: 0.4;
+}
+
+/* ========================================
+   ARCHITECTURAL LINE PATTERN
+   ======================================== */
+
+.arch-lines {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.06;
+}
+
+.arch-lines line {
+  stroke: var(--bark);
+  stroke-width: 0.5;
 }
